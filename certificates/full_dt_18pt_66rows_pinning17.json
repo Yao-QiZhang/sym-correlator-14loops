@@ -1,0 +1,78 @@
+{
+  "H0": {
+    "values8": [-30, -6, 6, 19, 11, 0],
+    "rows": [
+      [1, "abd", "abacadaebebfbgcdcgchdidjejekfgflfmghhihniniojkjoklkplmlpmnmqnqopoqpq", "-"],
+      [-1, "bae", "abacadaebebfbgcdcgchdidjejekfgflfmghhihniniojkjoklkplmlpmnmqnqopoqpq", "-"],
+      [1, "ebj", "abacadaebebfbgcdcgchdidjejekfgflfmghhihniniojkjoklkplmlpmnmqnqopoqpq", "-"],
+      [-1, "ebj", "abacadaeagbebfbgbjcdcgchdedidjejekfgflfmghhihniniojkjoklkplmlpmnmqnqopoqpq", "ajbdeg"],
+      [1, "ebj", "abacadaebebfbgblcdcgchdedidjejekfgflfmghhihniniojkjoklkplmlpmnmqnqopoqpq", "bdel"],
+      [1, "bjq", "abacadaqbebfbjbqcdcfcgdhdidqefekelfgghgmhmhnijiniqjkjoklkolmlpmpnonpop", "bd"],
+      [1, "abq", "abadaeafaqbcbfbgchcicqdidjdqefekelfgghgmhmhnijiniqjkjoklkolmlpmpnonpop", "ai"],
+      [-1, "abd", "abacadaiaqbdbebfbqcdcfcgdhdiefekeleqfgghgmhmhnijiniqjkjojqklkolmlpmpnonpop", "aebidq"],
+      [-1, "abd", "abacadaiaqbdbebfbqcdcfcgdhdiefekelfgghgmhmhnijiniqjkjojqklkokqlmlpmpnonpop", "akbidq"],
+      [1, "bef", "abacadaeagbebfbjbkcdcgchdedidjejfgflfmghhihniniojkjoklkplmlpmnmqnqopoqpq", "ajbd"],
+      [1, "baq", "abacadafaqbebfbibqcdcfcgdhdiefekelfgghgmhmhnijiniqjkjojqklkokqlmlpmpnonpop", "aibkfq"],
+      [1, "baq", "abacadafaqbdbebqcdcfcgdhdiefekeleqfgghgmhmhnijiniqjkjojqklkolmlpmpnonpop", "aedq"],
+      [1, "aeq", "abacadaeapaqbcbebfcgchcqdedjdkeffgflglgmhihmhphqijinipjkjnjpklkolomnmonopq", "ahajcp"],
+      [-1, "abd", "abacadafaqbdbebqcdcfcgdhdiefekeleqfgghgmhmhnijiniqjkjojqklkolmlpmpnonpop", "aedq"],
+      [-1, "qbi", "abacadafaqbebfbibqcdcfcgdhdiefekelfgghgmhmhnijiniqjkjojqklkokqlmlpmpnonpop", "aibkfq"]
+    ]
+  },
+  "H1": {
+    "values8": [-4, 6, 0, -2],
+    "rows": [
+      [1, "abd", "abacadaebcbfbgchcidedidjdkefelfgflghgmhihnhoijjojpklkpkqlmmnmqnonqoppq", "dh"],
+      [-1, "bac", "abacadaebcbfbgchcidedidjdkefelfgflghgmhihnhoijjojpklkpkqlmmnmqnonqoppq", "dh"],
+      [1, "cbi", "abacadaebcbfbgchcidedidjdkefelfgflghgmhihnhoijjojpklkpkqlmmnmqnonqoppq", "dh"],
+      [-1, "abq", "abafahaqbgbhbqcdchcicjcqdedkdqefekeqfgflghgmgnhiiniojkjojpkllmlpmnmpnoop", "cghq"],
+      [1, "bgq", "abacadaqbebfbgbqcdchcicjcqdedkefekfgflghgmgnhihqiniojkjojpkllmlpmnmpnoop", "bccg"],
+      [1, "adq", "abadaeafaqbgbhbqcdchcicjcqdedkefekfgflghgmgnhihqiniojkjojpkllmlpmnmpnoop", "ahcg"],
+      [-1, "baq", "abacadaqbcbebqcdchcicjdedkefekfgflfqghgmgngqhihqiniojkjojpkllmlpmnmpnoop", "cgcq"],
+      [1, "afq", "aeafagapaqbcbgbhbibpbqcdcjcpdedjdpefekfgflfmghgqhmhnijiniojkklkolmlomnnopq", "abbfgp"],
+      [1, "bah", "abafahaqbgbhbqcdchcicjcqdedkdqefekeqfgflghgmgnhiiniojkjojpkllmlpmnmpnoop", "cghq"],
+      [1, "abq", "abagapaqbcbgbhbibqcdcjcqdedjdqefekepfgflfmfpghgphmhnijiniojkklkolmlomnnopq", "bfbpgq"],
+      [1, "abq", "abacapaqbcbgbhbibqcdcjdedjdqefekepfgflfmfpghgphmhnijiniojkklkolmlomnnopq", "bfbp"],
+      [-1, "abq", "abacahaqbfbgbhbqcdchcicjcqdedkdqefekeqfgflghgmgnhiiniojkjojpkllmlpmnmpnoop", "bccghq"]
+    ]
+  },
+  "H2": {
+    "values8": [32, -34, 1],
+    "rows": [
+      [2, "ace", "abacadaebcbfbgbhbicjckdedkdlefemfgfmgngohihohpijiqjkjqkllmlnlplqmnnooppq", "blbl"],
+      [-1, "ead", "abacadaebcbfbgbhbicjckdedkdlefemfgfmgngohihohpijiqjkjqkllmlnlplqmnnooppq", "blbl"],
+      [-2, "ead", "abacadaeafbcbfbgbhbicjckdedkdlekemfgfmgngohihohpijiqjkjqkllmlnlplqmnnooppq", "akblbl"],
+      [2, "dkq", "abacadaqbcbebfbgbhcicjcqdedkdldqefelfmfnghgngohihpijipjkjqklkmkokplmmnnoop", "bkbkcd"],
+      [2, "djq", "abacadaeaqbcbebfbgbhcicjdjdkdqefelfmfnghgngohihpijipjkjqklkmkokplmlqmnnoop", "ajbkbk"],
+      [2, "djq", "abacadaeaqbcbebfbgbhcdcicjdjdqefelfmfnghgngohihpijipjkjqklkmkokpkqlmlqmnnoop", "ajbkbkcq"],
+      [-1, "daq", "abacadaeaqbcbebfbgbhcdcicjdjdqefelfmfnghgngohihpijipjkjqklkmkokpkqlmlqmnnoop", "ajbkbkcq"]
+    ]
+  },
+  "Z12": {
+    "values8": [-3, 16, -5, -5, -3],
+    "rows": [
+      [1, "abd", "abacadaebcbfbgbhchcicjdedjdkdlefelemfgfmghgngohihoijioipjkklkpkqlmlqmnmqnonqoppq", "bdcegkhlimoq"],
+      [-1, "bac", "abacadaebcbfbgbhchcicjdedjdkdlefelemfgfmghgngohihoijioipjkklkpkqlmlqmnmqnonqoppq", "bdcegkhlimoq"],
+      [1, "bcf", "abacadaebcbfbgbhchcicjdedjdkdlefelemfgfmghgngohihoijioipjkklkpkqlmlqmnmqnonqoppq", "bdcegkhlimoq"],
+      [-1, "abi", "abacagahaiaqbebfbgbibqcdcicjckcqdedkdldqefeleqfgfmfnghgnhihnhoijjkjojpklkplmlpmnmpnoop", "adaebcbcfjgkhliqnp"],
+      [1, "aiq", "acadaiajakaqbcbebfbgbqcgchcidedkdldqefeleqfgfmfnghgnhihnhoijjkjojpklkplmlpmnmpnoop", "abaecdfjgkhlnp"],
+      [-1, "bag", "abacagaiaqbebfbgbhbibqcdcicjckcqdedkdldqefeleqfgfmfnghgnhihnhoijjkjojpklkplmlpmnmpnoop", "aebcbcbdfjgkhliqnp"],
+      [-1, "abq", "abagahaqbebfbgbqcdcicjckcqdedkdlefelfgfmfnghgnhihnhoijiqjkjojpklkplmlpmnmpnoop", "bcfjgkhlnp"],
+      [1, "bag", "abacadagaqbebfbgbhbibqcdcicjckcqdedkdlefelfgfmfnghgnhihnhoijiqjkjojpklkplmlpmnmpnoop", "aibcbcbdfjgkhlnp"],
+      [1, "adq", "abadaeafagaqbgbhbibqcdcicjckcqdedkdlefelfgfmfnghgnhihnhoijiqjkjojpklkplmlpmnmpnoop", "acaibdfjgkhlnp"],
+      [-1, "abd", "abadaeaqbgbhbibqcdcicjckdedkdlefeleqfgfmfnfqghgngqhihnhoijjkjojpklkplmlpmnmpnoop", "bedqfjgkhlnp"],
+      [1, "abe", "abacaeafbcbgbhchcicjdedjdkdlefelemfgfmghgngohihoijioipjkklkpkqlmlqmnmqnonqoppq", "cegkhlimoq"],
+      [-1, "bag", "abacadagaqbfbgbhbibqcdcicjckdedkdldqefeleqfgfmfnfqghgnhihnhoijjkjojpklkplmlpmnmpnoop", "afbdbdcqfjgkhlnp"],
+      [1, "abc", "abacaeaqbebfbgbqcdcicjckdedkdlefelfgfmfnghgngqhihnhohqijiqjkjojpklkplmlpmnmpnoop", "bceqfjgkhlnp"],
+      [1, "ahp", "acahaiajapbdbebfbpbqcdcjckcpdedkdpefelemfgfmfqghgmgngqhihqijiniojkjoklkolmlomnno", "adbceifjgkmo"],
+      [1, "aiq", "abagahaiaqbebfbgbqcdcicjckcqdedkdlefeleqfgfmfnghgnhihnhoijjkjojpklkplmlpmnmpnoop", "aebcfjgkhlnp"],
+      [1, "afq", "adaeafagapaqbcbhbibjbpcdcjckcqdedkefelemfgfmfqghgmgnhihpijiniojkjoklkolmlomnnopq", "abaceifjgkmo"],
+      [1, "bae", "abagahaqbebfbgbqcdcicjckcqdedkdlefelfgfmfnghgnhihnhoijiqjkjojpklkplmlpmnmpnoop", "bcfjgkhlnp"],
+      [-1, "acp", "abacaiajapbdbebfbqcdcjckcpdedkefelemfgfmfqghgmgngqhihphqijiniojkjoklkolmlomnnopq", "aqbceifjgkmo"],
+      [-1, "acq", "acadaeafapaqbcbhbibjbpcdcjckdedkefelemfgfmfqghgmgngqhihphqijiniojkjoklkolmlomnnopq", "abahcqeifjgkmo"],
+      [-1, "daq", "abadaeaqbcbfbgbhchcicqdedjdkdqefekelfgflghgmgnhihninioiqjkjojpjqklkplmlpmnmpnoop", "bdeqgjhkilnp"],
+      [-1, "bag", "abadagaiaqbfbgbhbibqcdcicjckdedkdldqefeleqfgfmfnfqghgnhihnhoijjkjojpklkplmlpmnmpnoop", "afbdbdfjgkhliqnp"],
+      [1, "baf", "abacadaqbdbebfbgbqcdcicjckcqdedkdlefelfgfmfnghgngqhihnhohqijiqjkjojpklkplmlpmnmpnoop", "bcbcdqdqfjgkhlnp"]
+    ]
+  }
+}
