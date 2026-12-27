@@ -22,9 +22,12 @@ multiplicity. We use the conventions
 
 $$
  X_{ij}=(x_i-x_j)^2,\qquad
- f_G=\frac{\prod_{ij\in N} X_{ij}}{\prod_{ij\in P} X_{ij}},\qquad
- \mathcal F_n=\sum_{[G]} c_n(G)\,
- \frac{1}{|\operatorname{Aut}G|}\sum_{\sigma\in S_n}\sigma f_G .
+ f_G=\frac{\prod_{ij\in N} X_{ij}}{\prod_{ij\in P} X_{ij}},
+$$
+
+$$
+ \mathcal F_n=\sum_{[G]}\frac{c_n(G)}{|\mathrm{Aut}(G)|}
+ \sum_{\sigma\in S_n}\sigma f_G .
 $$
 
 We cancel common factors before drawing the f-graph. Each denominator edge gives
@@ -78,7 +81,7 @@ $D_j=\prod_{ab\in P_j}X_{ab}$. The ordered lists $A_j$ and $B_j$ select the rows
 and columns of the squared-distance matrix $X$. The letters $a,\ldots,r$ label
 points $1,\ldots,18$. The order of the labels fixes the sign of each minor.
 
-| $j$ | $A_j$ | $B_j$ | Minor size | Denominator edges | Double triangles | Triangles | $\#\mathrm{Aut}(P_j)$ | Sign $\epsilon_j$ |
+| $j$ | $A_j$ | $B_j$ | Minor size | Denominator edges | Double triangles | Triangles | $\lvert\mathrm{Aut}(P_j)\rvert$ | Sign $\epsilon_j$ |
 |---:|---|---|---:|---:|---:|---:|---:|---:|
 | 1 | `abcdhijklmqr` | `abdefghmnopq` | 12 | 48 | 48 | 32 | 12 | +1 |
 | 2 | `abcdghijklpq` | `adefghlmnopr` | 12 | 48 | 48 | 32 | 4 | −1 |
@@ -89,8 +92,8 @@ points $1,\ldots,18$. The order of the labels fixes the sign of each minor.
 With these conventions we have
 
 $$
- w_j=\frac{\epsilon_j}{|\operatorname{Aut} P_j|}
- \sum_{\sigma\in S_{18}}\sigma\!\left(\frac{\det X_{A_j,B_j}}{D_j}\right),\qquad X_{aa}=0 .
+ w_j=\frac{\epsilon_j}{|\mathrm{Aut}(P_j)|}
+ \sum_{\sigma\in S_{18}}\sigma\left(\frac{\det X_{A_j,B_j}}{D_j}\right),\qquad X_{aa}=0 .
 $$
 
 A vertex of degree five in $P_j$ occurs in one of $A_j,B_j$, a vertex of degree
@@ -218,7 +221,9 @@ f-graph $L$. In each resulting f-graph $U$, select $t(U)$ allowed central
 vertices by a criterion independent of the labelling. Keep an insertion
 if the new vertex belongs to this set and assign it the weight
 
-$$\frac{|\operatorname{Aut}(U)|}{|\operatorname{Aut}(L)|\,t(U)}.$$
+$$
+ \frac{|\mathrm{Aut}(U)|}{|\mathrm{Aut}(L)| t(U)}.
+$$
 
 For a given central vertex, the symmetries of $L$ preserving the insertion
 site correspond to the symmetries of $U$ fixing that vertex. Summing over
