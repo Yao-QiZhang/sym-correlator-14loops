@@ -2,7 +2,7 @@
 
 This repository contains the [bootstrap results](BOOTSTRAP.md), the
 [coefficient distribution](table_ii.tsv) and Python, C++ and Mathematica readers.
-The full f-graph archive (`correlator.fgz`) is not yet available for download.
+The [full f-graph archive](https://github.com/Yao-QiZhang/sym-correlator-14loops/releases/tag/v1.0.0) is available from GitHub Releases.
 
 The [coefficient table](BOOTSTRAP.md#table-ii-coefficient-distribution) counts
 all planar f-graphs at 1–13 loops, including those with zero coefficient,
@@ -12,6 +12,29 @@ At 14 loops the double-triangle rule leaves 33 free parameters and the triangle
 rule fixes 28 of them. We choose $H_1=\cdots=H_5=0$ for the
 [five remaining directions](BOOTSTRAP.md#why-five-coefficients-remain-free),
 which vanish identically in four dimensions.
+
+## Download the f-graphs
+
+From the directory containing `correlator.py`, run
+
+```sh
+python3 -B download.py
+```
+
+The script downloads the 62 parts of [release v1.0.0](https://github.com/Yao-QiZhang/sym-correlator-14loops/releases/tag/v1.0.0) and assembles
+`local_data/correlator.fgz` (5,196,317,782 bytes, 4.84 GiB). It checks each
+part and the complete file against [SHA256SUMS](SHA256SUMS). If interrupted,
+run the same command again. It reuses verified parts. Only the Python standard
+library is required for the download.
+
+If you downloaded all 62 parts by hand, place them in the same directory
+as `correlator.py` and run the following on macOS or Linux with an empty
+`local_data` directory.
+
+```sh
+mkdir -p local_data
+cat correlator.fgz.part[0-9][0-9][0-9] > local_data/correlator.fgz
+```
 
 ## Read the coefficient distribution
 
@@ -25,8 +48,8 @@ python3 -B correlator.py histogram 14
 
 ## Read individual f-graphs
 
-The remaining examples require `local_data/correlator.fgz`. If you already
-have the file, verify its SHA-256 checksum and contents before use.
+The following examples require `local_data/correlator.fgz`. To check the
+assembled file and the individual data streams, run
 
 ```sh
 echo '7c84f01590390eb76032487e4507c9a19b1757f17c75d0e90f0ddaa6a5b137bb  local_data/correlator.fgz' | shasum -a 256 -c -
@@ -43,7 +66,7 @@ python3 -B correlator.py export 14 --sector wheels --limit 20
 python3 -B correlator.py export 14 --sector direct --mu 6 --limit 20
 ```
 
-The default export skips zeros. Through loop 13 use `--include-zero` to include all graphs. The default output includes only 10 f-graphs. Use `--limit 0` to remove this restriction.  At $L=13,14$ `--sector direct` selects the f-graphs that do not require reconstruction via the square rule and  `--sector wheels` selects the f-graphs reconstructed via the square rule. `--mu` counts numerator edges with multiplicity. For direct 14-loop lookups with a fixed `--mu`, `--start` and `--stop` restrict the query to a half-open range of palette blocks.
+The default export skips zeros. Through loop 13 use `--include-zero` to include all graphs. The default output includes only 10 f-graphs. Use `--limit 0` to remove this restriction. At $L=13,14$ `--sector direct` selects the f-graphs that do not require reconstruction via the square rule and `--sector wheels` selects the f-graphs reconstructed via the square rule. `--mu` counts numerator edges with multiplicity. For direct 14-loop lookups with a fixed `--mu`, `--start` and `--stop` restrict the query to a half-open range of palette blocks.
 
 A TSV row gives the coefficient, denominator and numerator. Each pair of letters denotes an edge, with `a` for vertex 1, `b` for vertex 2 and so on. Repeated pairs are powers, and `-` denotes an empty numerator. Common factors have already been cancelled. The denominator degree minus the numerator degree is four at each vertex.
 
