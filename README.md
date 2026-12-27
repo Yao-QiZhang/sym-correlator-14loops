@@ -1,34 +1,43 @@
 # Planar four-point correlator through fourteen loops
 
-Loops 1–13 include every f-graph, including those with zero coefficient.
-Loop 14 contains only the 15,453,410,174 nonzero f-graphs.
-[The coefficient table](table_ii.tsv) uses one column per loop order.
-The [bootstrap summary](BOOTSTRAP.md) presents the results, [Table II](BOOTSTRAP.md#table-ii-coefficient-distribution) and [why five coefficients remain free](BOOTSTRAP.md#why-five-coefficients-remain-free).
+This repository contains the [bootstrap results](BOOTSTRAP.md), the
+[coefficient distribution](table_ii.tsv) and Python, C++ and Mathematica readers.
+The full f-graph archive (`correlator.fgz`) is not yet available for download.
 
-At 14 loops the double-triangle rule leaves 33 free parameters and the triangle rule fixes 28 of them. We choose $H_1=\cdots=H_5=0$ for the five remaining directions, which vanish identically in four dimensions.
+The [coefficient table](BOOTSTRAP.md#table-ii-coefficient-distribution) counts
+all planar f-graphs at 1–13 loops, including those with zero coefficient,
+and the 15,453,410,174 nonzero f-graphs at 14 loops.
 
-## Download the data
+At 14 loops the double-triangle rule leaves 33 free parameters and the triangle
+rule fixes 28 of them. We choose $H_1=\cdots=H_5=0$ for the
+[five remaining directions](BOOTSTRAP.md#why-five-coefficients-remain-free),
+which vanish identically in four dimensions.
 
-The data are available on [Zenodo](https://doi.org/10.5281/zenodo.25557853).
-From the directory containing `correlator.py`, download `correlator.fgz`
-(4.84 GiB) and verify its SHA-256 checksum before use.
+## Read the coefficient distribution
+
+Run this command from the repository root. It reads `table_ii.tsv` directly
+and works without the archive. Replace `14` with any loop order from 1 to 13
+to see the corresponding distribution.
 
 ```sh
-mkdir -p local_data
-curl -fL --retry 3 -C - -o local_data/correlator.fgz \
-  'https://zenodo.org/records/25557853/files/correlator.fgz?download=1'
+python3 -B correlator.py histogram 14
+```
+
+## Read individual f-graphs
+
+The remaining examples require `local_data/correlator.fgz`. If you already
+have the file, verify its SHA-256 checksum and contents before use.
+
+```sh
 echo '7c84f01590390eb76032487e4507c9a19b1757f17c75d0e90f0ddaa6a5b137bb  local_data/correlator.fgz' | shasum -a 256 -c -
 python3 -B correlator.py verify
 ```
 
 On Linux, you can replace `shasum -a 256` with `sha256sum`.
 
-## Read a sample
-
 Run from this directory. Use Python 3.14 or Python 3.10–3.13 with system libzstd.
 
 ```sh
-python3 -B correlator.py histogram 14
 python3 -B correlator.py export 13 --include-zero --limit 20
 python3 -B correlator.py export 14 --sector wheels --limit 20
 python3 -B correlator.py export 14 --sector direct --mu 6 --limit 20
