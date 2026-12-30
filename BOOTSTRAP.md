@@ -165,8 +165,8 @@ $a,\ldots,r$, respectively. Each edge appears at both endpoints.
 We count each f-graph once up to relabelling and quote the coefficient of a
 single labelling. **Distinct coefficient** counts the different nonzero values
 of that coefficient. Through 13 loops we include all f-graphs, even those with
-zero coefficient. At 14 loops we count only nonzero contributions for
-$H_1=\cdots=H_5=0$. We write NA where the total or the number of zeros is unavailable.
+zero coefficient. At 14 loops we set $H_1=\cdots=H_5=0$.
+We write NA for counts that have yet to be determined.
 
 | Loops | Points | Total graphs | Zero | Total nonzero | Distinct coefficient |
 |---:|---:|---:|---:|---:|---:|
@@ -193,7 +193,12 @@ not apply. The SQ sector consists of those that admit at least one reduction.
 | Loops | Direct f-graphs | Direct nonzero | SQ f-graphs | SQ nonzero |
 |---:|---:|---:|---:|---:|
 | 13 | 600,843,575 | 142,541,484 | 19,020,737,661 | 554,263,975 |
-| 14 | NA | 3,420,850,498 | NA | 12,032,559,676 |
+| 14 | 17,163,073,374 | 3,420,850,498 | NA | 12,032,559,676 |
+
+At 14 loops each direct f-graph corresponds to one column of the 18-point
+DT matrix after applying the square rule. Of these f-graphs, 13,742,222,876
+have zero coefficient. We counted only the nonzero f-graphs in the SQ sector,
+so the total number of SQ f-graphs and the overall number of zeros remain unknown.
 
 To count the full basis through 13 loops, we first enumerate the allowed
 denominator graphs, counting different planar drawings of the same graph
