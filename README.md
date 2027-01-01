@@ -8,6 +8,10 @@ The [coefficient table](BOOTSTRAP.md#table-ii-coefficient-distribution) counts
 all planar f-graphs at 1–13 loops, including those with zero coefficient,
 and the 15,453,410,174 nonzero f-graphs at 14 loops.
 
+The [14-to-13-loop local system](local-system/) fixes the five remaining
+13-loop parameters using 66 double-triangle equations. The exact elimination
+can be reproduced without downloading the archive.
+
 At 14 loops the double-triangle rule leaves 33 free parameters and the triangle
 rule fixes 28 of them. We choose $H_1=\cdots=H_5=0$ for the
 [five remaining directions](BOOTSTRAP.md#why-five-coefficients-remain-free),
