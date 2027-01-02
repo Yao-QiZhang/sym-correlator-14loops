@@ -11,6 +11,8 @@ and the 15,453,410,174 nonzero f-graphs at 14 loops.
 The [14-to-13-loop local system](local-system/) fixes the five remaining
 13-loop parameters using 66 double-triangle equations. The exact elimination
 can be reproduced without downloading the archive.
+[All four local systems in Appendix A.3](local-system/README.md) can be checked
+with `python3 -B local-system/verify_all.py` using only the Python standard library.
 
 At 14 loops the double-triangle rule leaves 33 free parameters and the triangle
 rule fixes 28 of them. We choose $H_1=\cdots=H_5=0$ for the
